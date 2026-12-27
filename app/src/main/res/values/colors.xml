@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="awai_blue">#FF0F5494</color>
+    <color name="awai_blue_muted">#FF4A78AE</color>
+    <color name="nav_inactive">#FF7FA3CC</color>
+    <color name="sos_red_top">#FFE74C4A</color>
+    <color name="sos_red_bottom">#FFBB2E2B</color>
+    <color name="sos_red_border">#FFA32E2E</color>
+    <color name="sos_red_dark">#FFA32E2E</color>
+    <color name="people_pink">#FFE8559F</color>
+    <color name="people_text_dark">#FF4A0D2E</color>
+    <color name="people_text_muted">#FF7D2F5C</color>
+    <color name="people_card">#FF85194B</color>
+    <color name="people_card_subtle">#FFEBB5D0</color>
+    <color name="people_input">#FFF4B0D4</color>
+    <color name="people_hint">#FF9A4D75</color>
+    <color name="people_edit_btn">#4DFFFFFF</color>
+    <color name="people_toggle_off">#FFA8346F</color>
+    <color name="people_nav_inactive">#FF8F3A66</color>
+    <color name="profile_bg">#FFE2E2E2</color>
+    <color name="profile_title">#FF3D1230</color>
+    <color name="profile_subtitle">#FF8E7285</color>
+    <color name="profile_row_text">#FF111111</color>
+    <color name="profile_divider">#FFCFCFCF</color>
+    <color name="profile_icon">#FF808080</color>
+    <color name="profile_detail_title">#FF4A4A4A</color>
+    <color name="profile_detail_muted">#FF9E9E9E</color>
+    <color name="profile_field">#FFCACACA</color>
+    <color name="profile_hint">#FF8A8A8A</color>
+    <color name="profile_button">#FFF1F1F1</color>
+    <color name="profile_nav_active">#FF1C1C1C</color>
+    <color name="profile_nav_inactive">#FF808080</color>
+</resources>

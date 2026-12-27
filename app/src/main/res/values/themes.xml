@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.AWAIMobileApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/awai_blue</item>
+
+    </style>
+
+    <!-- Splash: same as the app theme. On Android 12+ the system's own launch
+         screen also uses AWAI blue, so there's no white flash before the splash. -->
+    <style name="Theme.AWAIMobileApp.Splash" parent="Theme.AWAIMobileApp">
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/awai_blue</item>
+    </style>
+
+    <style name="App.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+
+</resources>
